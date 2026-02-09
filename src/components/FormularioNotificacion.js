@@ -165,7 +165,7 @@ function FormularioNotificacion() {
   // Todo lo que está dentro del return() es lo que se mostrará en pantalla
   return (
     <div className="formulario-container">
-      <h2><i className="fas fa-envelope">Notificación</i> </h2>
+      <h2> 📩 Notificación </h2>
       
       {/* Mostramos mensajes de éxito o error si existen */}
       {mensaje && (
