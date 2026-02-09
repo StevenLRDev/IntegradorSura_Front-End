@@ -5,7 +5,8 @@
 import React, { useState, useEffect } from 'react';
 import { notificationService } from '../services/notificationService';
 import EditarNotificacion from './EditarNotificacion';
-import './ListaNotificaciones.css';
+import './ListaNotificaciones_Sura.css';
+
 
 function ListaNotificaciones() {
   

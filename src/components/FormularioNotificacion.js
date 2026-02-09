@@ -10,7 +10,8 @@ import React, { useState } from 'react';
 import { notificationService } from '../services/notificationService';
 
 // Importamos los estilos CSS (lo crearemos después)
-import './FormularioNotificacion.css';
+import './FormularioNotificacion_Sura.css';
+
 
 // Definimos nuestro componente como una función
 function FormularioNotificacion() {
@@ -164,7 +165,7 @@ function FormularioNotificacion() {
   // Todo lo que está dentro del return() es lo que se mostrará en pantalla
   return (
     <div className="formulario-container">
-      <h2>📧 Nueva Notificación</h2>
+      <h2><i className="fas fa-envelope">Notificación</i> </h2>
       
       {/* Mostramos mensajes de éxito o error si existen */}
       {mensaje && (

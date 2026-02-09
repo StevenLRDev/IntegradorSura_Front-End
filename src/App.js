@@ -6,7 +6,7 @@
 import React, { useState } from 'react';
 import FormularioNotificacion from './components/FormularioNotificacion';
 import ListaNotificaciones from './components/ListaNotificaciones';
-import './App.css';
+import './App_Sura.css';
 
 function App() {
   // Estado para controlar qué vista mostrar
@@ -16,7 +16,6 @@ function App() {
     <div className="App">
       {/* Header / Navbar */}
       <header className="app-header">
-        <img src="../src/assets/Sura.png" alt="Logo Sura" className="logo" />
         <h1>🔔 SuraNotify</h1>
         <p className="subtitulo">Proyecto Integrador - Sura G8</p>
       </header>
